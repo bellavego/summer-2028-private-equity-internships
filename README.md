@@ -24,15 +24,9 @@ Jump to: [Private equity, credit and venture (12)](#private-equity-credit-and-ve
 
 **Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027)
 
-Investment banking programs are on their own list and MBA programs are left out.
-
-**38 open postings from 24 employers on our board**.
-
-**Employers with the most open roles:** Barclays (5), Bain Capital (3), Ardian (2). 18 postings state pay and 3 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-private-equity-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Investment banking programs are on their own list and MBA programs are left out.
 
 ## Private equity, credit and venture (12)
 
@@ -95,6 +89,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | 2028 Private Equity Infrastructure, Summer Analyst | New York, NY | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=183f5e8&utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.locked-trial) |
 | 2028 Private Equity (BCP), Summer Analyst - New York/ San Francisco | New York, NY +1 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=e7e9de4&utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.locked-trial) |
 | 2028 Strategic Partners, Investment Summer Analyst | New York, NY | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=3b2f15d&utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.locked-trial) |
+
+## This list in numbers
+
+**38 open postings from 24 employers on our board**.
+
+**Employers with the most open roles:** Barclays (5), Bain Capital (3), Ardian (2). 18 postings state pay and 3 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-private-equity-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
