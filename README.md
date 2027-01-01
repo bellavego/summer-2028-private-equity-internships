@@ -6,6 +6,8 @@ Summer 2028 internships at private equity, private credit, venture capital, hedg
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the 14 newest roles here now ([titles](#new-in-the-last-3-days-14)).
 
+**Posted since Dec 30: 14 summer 2028 programs at 6 employers.** Truist Securities (5), Morgan Stanley (3), Bank of America (2), Wells Fargo (2), CIBC (1), Graham Partners (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.top-opened).
+
 **Newest free jobs**
 
 - [2028 Blackstone BXMA Absolute Return Summer Analyst](https://www.bellavego.com/jobs/blackstone-2028-blackstone-bxma-absolute-return-summer-analyst-0b24994?utm_source=github&utm_medium=list&utm_campaign=summer-2028-private-equity-internships&utm_content=summer-2028-private-equity-internships.top-free) · Blackstone · New York, NY · $110K yearly rate · posted Dec 29
